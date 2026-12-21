@@ -2,4 +2,4 @@
 
 First line written in PureAgile and proposed to GitHub.
 
-Second line added while the pull request is open.
+GITHUB-SIDE line added while the pull request is open.
