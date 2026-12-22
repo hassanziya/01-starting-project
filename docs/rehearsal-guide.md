@@ -21,10 +21,10 @@ npm start
 
 ## Who to ask
 
-| Topic | Team | Reply time |
-| --- | --- | --- |
-| Access and accounts | IT Support | Same day |
-| App and website | Frontend | Two hours |
-| Data and reports | Backend | Next day |
+| Topic               | Team       | Reply time          |
+| ------------------- | ---------- | ------------------- |
+| Access and accounts | IT Support | Same day            |
+| App and website     | Frontend   | TwWithin twoo hours |
+| Data and reports    | Backend    | Next day            |
 
 > Stuck for more than 30 minutes? Ask. Someone has seen it before.
