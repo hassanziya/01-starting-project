@@ -7,6 +7,7 @@ Welcome to the team. This guide takes you from a new laptop to your first change
 - A GitHub account with access to this repository
 - Node.js 22 or newer
 - An invitation to the team workspace
+- testing for chnages
 
 ## Set up the project
 
