@@ -1,0 +1,3 @@
+# Guides index
+
+Start here.
