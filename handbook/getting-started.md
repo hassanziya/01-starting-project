@@ -1,4 +1,4 @@
-# Getting started guide 2027
+# Getting started guide from GitHub
 
 Welcome to the team. This guide takes you from a new laptop to your first change in about one hour.
 
