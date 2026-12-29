@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this list for every release. The release owner ticks each step.
+Use this list for every release. The release owner ticks each step. Walk check.
 
 ## Before the release
 
