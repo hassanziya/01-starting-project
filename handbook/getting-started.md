@@ -1,6 +1,6 @@
 # Getting started guide from GitHub
 
-Welcome to the team. This guide takes you from a new laptop to your first change in about one hour.
+Welcome to the team. This guide takes you from a new laptop to your first change in about two hours, edited on GitHub.
 
 ## Before you start
 
